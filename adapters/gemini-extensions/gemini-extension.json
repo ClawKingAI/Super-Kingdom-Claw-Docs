@@ -1,0 +1,6 @@
+{
+  "name": "super-kingdom-claw-docs",
+  "description": "Documentation for Kingdom Claw, a production-oriented AI agent platform described as 60+ specialized agents, 1,340+ skills, and a self-evolution engine.",
+  "version": "3.0.0",
+  "contextFileName": "GEMINI.md"
+}
