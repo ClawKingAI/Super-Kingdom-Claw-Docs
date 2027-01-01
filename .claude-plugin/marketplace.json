@@ -1,0 +1,13 @@
+{
+  "name": "super-kingdom-claw-docs-marketplace",
+  "owner": {
+    "name": "ClawKingAI"
+  },
+  "plugins": [
+    {
+      "name": "super-kingdom-claw-docs",
+      "source": "./",
+      "description": "Documentation for Kingdom Claw, a production-oriented AI agent platform described as 60+ specialized agents, 1,340+ skills, and a self-evolution engine."
+    }
+  ]
+}

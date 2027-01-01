@@ -1,521 +1,274 @@
-<!-- Social Preview Image -->
-<img src="assets/banner.png" alt="Kingdom Claw Banner" width="100%"/>
-
-<div align="center">
-<br/>
-
-<img src="https://img.shields.io/badge/Version-3.0.0-FFD700?style=for-the-badge&labelColor=1a1a2e&logoColor=FFD700" alt="Version"/>
-<img src="https://img.shields.io/badge/Status-Production-00FF88?style=for-the-badge&labelColor=1a1a2e" alt="Status"/>
-<img src="https://img.shields.io/badge/Skills-1,340%2B-FF6B6B?style=for-the-badge&labelColor=1a1a2e" alt="Skills"/>
-<img src="https://img.shields.io/badge/Agents-60%2B-9B59B6?style=for-the-badge&labelColor=1a1a2e" alt="Agents"/>
-<img src="https://img.shields.io/badge/Patterns-21-00D4FF?style=for-the-badge&labelColor=1a1a2e" alt="Patterns"/>
-<img src="https://img.shields.io/badge/Models-5%20Premium-B4151C?style=for-the-badge&labelColor=1a1a2e" alt="Models"/>
-
-<br/><br/>
-
-### 🧠 "One agent learns, all agents benefit. Every failure becomes improvement."
-
-<br/>
-
-| 🚀 **Deploy in hours** | 🤖 **Autonomous 24/7** | 🧬 **Self-Evolving** | 🌐 **Omnichannel** |
-|---|---|---|---|
-
-</div>
-
----
-
-<pre align="center" style="font-family: monospace; font-size: 14px;">
-
-    ██╗  ██╗██╗███╗   ██╗ ██████╗ ██████╗  ██████╗ ███╗   ███╗
-    ██║ ██╔╝██║████╗  ██║██╔════╝ ██╔══██╗██╔═══██╗████╗ ████║
-    █████╔╝ ██║██╔██╗ ██║██║  ███╗██║  ██║██║   ██║██╔████╔██║
-    ██╔═██╗ ██║██║╚██╗██║██║   ██║██║  ██║██║   ██║██║╚██╔╝██║
-    ██║  ██╗██║██║ ╚████║╚██████╔╝██████╔╝╚██████╔╝██║ ╚═╝ ██║
-    ╚═╝  ╚═╝╚═╝╚═╝  ╚═══╝ ╚═════╝ ╚═════╝  ╚═════╝ ╚═╝     ╚═╝
-
-                 ██████╗██╗      █████╗ ██╗    ██╗
-                ██╔════╝██║     ██╔══██╗██║    ██║
-                ██║     ██║     ███████║██║ █╗ ██║
-                ██║     ██║     ██╔══██║██║███╗██║
-                ╚██████╗███████╗██║  ██║╚███╔███╔╝
-                 ╚═════╝╚══════╝╚═╝  ╚═╝ ╚══╝╚══╝
-
-     THE AI AGENT SYSTEM THAT RUNS YOUR BUSINESS WHILE YOU SLEEP
-
-</pre>
-
----
-
-## 🎬 See It In Action
-
-<div align="center">
-<img src="assets/videos/kingdom-claw-demo.gif" alt="Kingdom Claw Demo" width="100%" />
-<br/>
-<sub>⚡ <strong>Kingdom Claw Demo</strong> — Watch the agent network visualize in real-time</sub>
-<br/><br/>
-<img src="assets/videos/agent-builder-demo.gif" alt="Agent Builder Demo" width="100%" />
-<br/>
-<sub>🔧 <strong>Agent Builder Demo</strong> — See the system write its own code and spawn specialized agents</sub>
-</div>
-
----
-
-
-## 🎯 What Is This?
-
-**This is not a chatbot. This is an autonomous empire.**
-
-Kingdom Claw is a complete, production-ready AI agent platform that doesn't just *talk* about work — it **does the work**. 60+ specialized agents, 1,340+ battle-tested skills, and a self-evolution engine that makes the system smarter every single day.
-
-```
-┌─────────────────────────────────────────────────────────────────────┐
-│                                                                     │
-│  🗣 YOU SAY: "Generate a video for my product launch"               │
-│                                                                     │
-│  ┌─────┐   ┌──────────┐   ┌──────────┐   ┌──────────┐   ┌──────┐ │
-│  │ 🧠  │──►│ 🎬 VIDEO  │──►│ 📝 SCRIPT│──►│ 🔊 RENDER│──►│ 🌐   │ │
-│  │ LLM │   │ PLANNER  │   │ WRITER  │   │  ENGINE  │   │ LIVE │ │
-│  └─────┘   └──────────┘   └──────────┘   └──────────┘   └──────┘ │
-│                                                                     │
-│  🗣 YOU SAY: "Post to all my social channels"                       │
-│                                                                     │
-│  ┌─────┐   ┌──────────┐   ┌──────────┐   ┌──────────┐             │
-│  │ 🧠  │──►│ 📱 SOCIAL │──►│ 🎨 MEDIA │──►│ 🚀 POST │             │
-│  │ LLM │   │ PLANNER  │   │ CREATOR  │   │  ENGINE │             │
-│  └─────┘   └──────────┘   └──────────┘   └──────────┘             │
-│             ┌──X/Twitter──┐ ┌──Instagram──┐ ┌──LinkedIn──┐        │
-│             │  TikTok     │ │  Facebook   │ │  YouTube   │        │
-│             └─────────────┘ └─────────────┘ └────────────┘        │
-│                                                                     │
-│  🗣 YOU SAY: "Extract leads from this website"                      │
-│                                                                     │
-│  ┌─────┐   ┌──────────┐   ┌──────────┐   ┌──────────┐   ┌──────┐ │
-│  │ 🧠  │──►│ 🕷️ ANTI- │──►│ 🎯 LEAD  │──►│ ✉️ EMAIL │──►│ DONE │ │
-│  │ LLM │   │ BOT BOT │   │ ENRICHER│   │  ENGINE │   │  ✓   │ │
-│  └─────┘   └──────────┘   └──────────┘   └──────────┘   └──────┘ │
-│                                                                     │
-└─────────────────────────────────────────────────────────────────────┘
-```
-
----
-
-## ⚡ What Makes This Different
-
-| You Probably Use This | Kingdom Claw Delivers |
-|----------------------|----------------------|
-| 🗣️ *ChatGPT talks about work* | ⚡ **Does the work — deploys, ships, sends** |
-| 📝 *Claude writes code snippets* | 🚀 **Writes, runs, tests, deploys to production** |
-| 💬 *Gmail suggests replies* | ✉️ **Manages full email campaigns, replies, sequences** |
-| 🔗 *Shares a link from Google* | 🌐 **Browses, scrapes past anti-bot, extracts data** |
-| 🧠 *"I have no memory of this conversation"* | 💾 **Remembers everything — forever** |
-| 📱 *Hootsuite schedules posts* | 🤖 **Creates content + media + posts across X, IG, LI, FB, TT, YT** |
-| 🎬 *Descript edits videos* | 🎥 **Generates full videos from text prompts** |
-| ⏰ *Only works when you chat* | ⏰ **Runs 24/7 via automated cron pipelines** |
-| 👤 *One brain, single personality* | 👥 **60+ specialized agents in a coordinated network** |
-| 🧱 *Can't improve itself* | 🧬 **Self-evolves — gets better every day** |
-
----
-
-## 🏆 Power Features
-
-<table>
-<tr>
-<td width="33%" align="center">
-<h3>🎥 Video Generation</h3>
-<sub>Text-to-video in minutes</sub><br/><br/>
-✅ Script generation<br/>
-✅ Professional voiceover<br/>
-✅ Custom branding<br/>
-✅ Multi-resolution export<br/>
-✅ Batch production
-</td>
-<td width="33%" align="center">
-<h3>📱 Social Media Army</h3>
-<sub>Auto-post across 6+ platforms</sub><br/><br/>
-✅ X/Twitter automation<br/>
-✅ Instagram carousels/reels<br/>
-✅ LinkedIn thought leadership<br/>
-✅ Facebook engagement<br/>
-✅ TikTok trending content<br/>
-✅ YouTube shorts & long-form<br/>
-✅ Audience mining & engagement
-</td>
-<td width="33%" align="center">
-<h3>🕷️ Anti-Bot Web Scraping</h3>
-<sub>Bypass Cloudflare & hCaptcha</sub><br/><br/>
-✅ Cloudflare Turnstile bypass<br/>
-✅ hCaptcha solving<br/>
-✅ Data extraction at scale<br/>
-✅ Competitor monitoring<br/>
-✅ Lead enrichment
-</td>
-</tr>
-<tr>
-<td width="33%" align="center">
-<h3>✉️ Email Outreach Engine</h3>
-<sub>Full campaign automation</sub><br/><br/>
-✅ Cold outreach sequences<br/>
-✅ Drip campaigns<br/>
-✅ Auto-reply classification<br/>
-✅ Open/click tracking<br/>
-✅ Smart follow-up scheduling
-</td>
-<td width="33%" align="center">
-<h3>🌐 Browser Control</h3>
-<sub>Full web interaction</sub><br/><br/>
-✅ Form filling & submission<br/>
-✅ Login automation<br/>
-✅ Screenshot & PDF capture<br/>
-✅ Multi-tab orchestration<br/>
-✅ Anti-detection fingerprinting
-</td>
-<td width="33%" align="center">
-<h3>⏰ Cron Automation</h3>
-<sub>Set it and forget it</sub><br/><br/>
-✅ Daily reports & briefings<br/>
-✅ Content scheduling<br/>
-✅ Lead scraping runs<br/>
-✅ System self-maintenance<br/>
-✅ Multi-timezone scheduling
-</td>
-</tr>
-<tr>
-<td width="33%" align="center">
-<h3>🧬 Self-Evolution Engine</h3>
-<sub>Gets better every day</sub><br/><br/>
-✅ Auto-fixes broken patterns<br/>
-✅ Learns from corrections<br/>
-✅ Cross-model validation<br/>
-✅ 5-layer safety gates<br/>
-✅ Versioned rollback
-</td>
-<td width="33%" align="center">
-<h3>☁️ Cloud Storage</h3>
-<sub>Unlimited asset hosting</sub><br/><br/>
-✅ Video/media storage<br/>
-✅ Campaign backup<br/>
-✅ Instant CDN delivery<br/>
-✅ Version history<br/>
-✅ Access-controlled
-</td>
-<td width="33%" align="center">
-<h3>🧠 Multi-Model AI</h3>
-<sub>7 premium models</sub><br/><br/>
-✅ DeepSeek V4 — Reasoning<br/>
-✅ GLM 5.1 — 744B parameter<br/>
-✅ Qwen3 Coder — Code specialist<br/>
-
-✅ Claude Opus 4 — Analysis<br/>
-✅ Multi-model verification<br/>
-✅ Automatic failover
-</td>
-</tr>
-</table>
-
----
-
-## 📦 What's Inside
-
-### 🧠 11 Integrated Knowledge Systems
-
-<table>
-<tr>
-<td width="50%">
-
-**Agent Intelligence**
-- 🎭 **agency-agents** — 60+ agent personalities
-- 🧠 **antigravity-awesome-skills** — 1,340+ production skills
-- 📚 **Agentic-Design-Patterns** — 21 core patterns + PDF
-
-</td>
-<td width="50%">
-
-**Model Integration**
-- 🤖 **GLM 5.1** — 744B reasoning model
-- 🧠 **DeepSeek V4** — Cutting-edge reasoning
-- 💻 **Qwen3 Coder** — Code-first specialist
-- 🔐 **NemoClaw** — Sandbox security
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-**Evolution Engine**
-- ⚡ **OpenSpace** — Self-evolution system
-- 🔄 **FIX/DERIVE/CAPTURE** — Auto-improvement
-- 📈 **46% fewer tokens, 4.2× better**
-
-</td>
-<td width="50%">
-
-**Production Ready**
-- 🛠️ **claude-code** — Anthropic's harness
-- 🐍 **claw-code** — Python harness port
-- 🌐 **openclaw** — Core framework
-
-</td>
-</tr>
-</table>
-
----
-
-### 🎭 60+ Agent Personalities
-
-```
-┌──────────────────────────────────────────────────────────────────────────────┐
-│                         KINGDOM CLAW AGENT NETWORK                           │
-├─────────────────┬──────────────────┬─────────────────┬───────────────────────┤
-│   ENGINEERING   │    MARKETING     │     DESIGN      │        SALES          │
-│      (23)       │      (27)        │       (8)       │        (8)            │
-├─────────────────┼──────────────────┼─────────────────┼───────────────────────┤
-│ ▸ Frontend Dev  │ ▸ Growth Hacker  │ ▸ UI Designer   │ ▸ Outbound Specialist│
-│ ▸ Backend Arch  │ ▸ SEO Specialist │ ▸ UX Researcher │ ▸ Lead Discovery     │
-│ ▸ DevOps Auto   │ ▸ Content Creator│ ▸ Brand Guardian │ ▸ Deal Architect     │
-│ ▸ Security Eng  │ ▸ TikTok Strateg │ ▸ Visual Story   │ ▸ Proposal Writer    │
-│ ▸ Data Engineer │ ▸ LinkedIn Master│ ▸ UX Architect   │ ▸ Pipeline Manager   │
-│ ▸ Mobile Dev    │ ▸ X/Twitter Guru │                 │ ▸ CRM Sync Agent     │
-│ ▸ AI Engineer   │ ▸ Instagram Pros │                 │ ▸ Follow-up Eng      │
-│ ▸ Code Reviewer │ ▸ Facebook Ads   │                 │                       │
-│ ▸ SRE           │ ▸ YouTube Pubs   │                 │                       │
-│ ▸ ...14 more    │ ▸ ...18 more     │                 │                       │
-└─────────────────┴──────────────────┴─────────────────┴───────────────────────┘
-```
-
----
-
-### 🧬 Self-Evolution Engine
-
-The system **improves itself** after every session:
-
-```
-┌───────────┐   ┌───────────┐   ┌───────────┐   ┌───────────┐
-│  EXECUTE  │──►│  ANALYZE  │──►│  DETECT   │──►│  FIX /    │
-│   TASK    │   │  RESULTS  │   │  PATTERN  │   │  DERIVE   │
-└───────────┘   └───────────┘   └───────────┘   └───────────┘
-      │               │               │               │
-      ▼               ▼               ▼               ▼
-┌───────────┐   ┌───────────┐   ┌───────────┐   ┌───────────┐
-│  BETTER   │◄──│  UPDATE   │◄──│  CREATE   │◄──│  CAPTURE  │
-│  SKILLS   │   │  SKILLS   │   │ ENHANCED  │   │   NOVEL   │
-└───────────┘   └───────────┘   └───────────┘   └───────────┘
-```
-
-**Proven Results:**
-- 📉 **46% fewer tokens** through skill reuse
-- 📈 **4.2× better performance** on benchmarks
-- 🔧 **Auto-fixes** when tools/APIs change
-- 🛡️ **5-layer safety gates** prevent bad changes
-- 🔄 **Versioned rollback** always available
-
----
-
-## 💡 Everything Kingdom Claw Can Do
-
-<table>
-<tr><td width="33%" valign="top">
-
-### 📢 Marketing & Outreach
-- Email campaigns & drip sequences
-- Social media auto-posting (X, IG, LI, FB, TT, YT)
-- Content repurposing across platforms
-- Audience mining & engagement
-- Brand monitoring
-- Ad creative generation
-- Hashtag strategy & optimization
-
-</td><td width="33%" valign="top">
-
-### 🛠️ Engineering
-- Full-stack app development
-- Code review & testing
-- Deployment & CI/CD
-- System monitoring
-- Database optimization
-- API integration
-- Security auditing
-
-</td><td width="33%" valign="top">
-
-### 💼 Business Operations
-- Lead generation & enrichment
-- Customer support automation
-- Data analysis & reporting
-- CRM sync & management
-- Invoice & billing automation
-- Market research
-- Contract drafting
-
-</td></tr>
-<tr><td width="33%" valign="top">
-
-### 🎨 Creative Production
-- Video generation from text
-- Image creation & editing
-- Brand asset management
-- Landing page design
-- Presentation creation
-- Podcast production
-- Animation & motion graphics
-
-</td><td width="33%" valign="top">
-
-### 🔬 Research & Intelligence
-- Competitor analysis
-- Market intelligence briefs
-- Trend identification
-- Source discovery
-- Deep-dive research cycles
-- PDF & document analysis
-- Data visualization
-
-</td><td width="33%" valign="top">
-
-### 🔄 Automation
-- Cron-scheduled pipelines
-- Browser automation
-- Web scraping & monitoring
-- File processing & conversion
-- Report generation
-- Multi-step workflows
-- System maintenance
-
-</td></tr>
-</table>
-
----
-
-## 🚀 Quick Deploy
-
-```bash
-# Clone the repository
-git clone https://github.com/ClawKingAI/Super-Kingdom-Claw-Docs.git
-cd Super-Kingdom-Claw-Docs
-
-# Install the framework
-npm install -g openclaw
-
-# Configure (add your model API keys)
-cp reference/CONFIG-TEMPLATE.yaml ~/.openclaw/config.yaml
-# Edit config.yaml with your model provider keys
-
-# Launch the gateway
-openclaw gateway start
-
-# Your agent empire is LIVE
-```
-
----
-
-## 📁 Repository Structure
-
-```
-Super-Kingdom-Claw-Docs/
-│
-├── 📖 README.md              ← You are here
-├── 📋 LICENSE.md             ← Usage terms
-├── 📋 LICENSE-ENTERPRISE.md  ← Enterprise terms
-│
-├── 🏛️ architecture/          ← System design
-│   ├── SYSTEM-OVERVIEW.md    ← Big picture
-│   ├── CORE-RUNTIME.md       ← Agent harness
-│   ├── PERMISSION-SYSTEM.md  ← Security model
-│   └── EVENT-STREAMING.md    ← Observability
-│
-├── 🧠 integration/           ← Operational patterns
-│   ├── CLAUDE-CODE-PATTERNS.md
-│   ├── HOOKS.md
-│   ├── SKILL-FRONTMATTER.md
-│   └── ORCHESTRATION-WORKFLOW.md
-│
-├── 🎭 kingdom-claw-core/     ← Agent system
-│   ├── runtime.py            ← Production harness
-│   ├── personas/library/     ← 60+ agents
-│   └── plugins/              ← Extensions
-│
-├── 🎬 assets/videos/         ← Demo videos
-│
-└── 🚀 deployment/            ← Production guides
-    ├── VPS-SETUP.md
-    └── PRODUCTION-CHECKLIST.md
-```
-
----
-
-## 🎓 The 21 Design Patterns
-
-Every task runs through these battle-tested patterns automatically:
-
-<div align="center">
-
-| Core | Advanced | Production | Enterprise |
-|:----:|:--------:|:----------:|:----------:|
-| 1. Prompt Chaining | 8. Memory Management | 12. Exception Handling | 15. A2A Communication |
-| 2. Routing | 9. Adaptation | 13. Human-in-Loop | 16. Resource Optimization |
-| 3. Parallelization | 10. MCP | 14. RAG | 17. Reasoning |
-| 4. Reflection | 11. Goal Setting | | 18. Guardrails |
-| 5. Tool Use | | | 19. Evaluation |
-| 6. Planning | | | 20. Prioritization |
-| 7. Multi-Agent | | | 21. Exploration |
-
-</div>
-
----
-
-## 🌐 Live Platform
-
-See Kingdom Claw in action — the official setup site running on the system itself:
-
-<div align="center">
-
-### 👑 [ai.here.now/kingdomclaw](https://ai.here.now/kingdomclaw/)
-
-*Pricing • Agent Overview • Setup Packages — all powered by Kingdom Claw*
-
-</div>
-
----
-
-## 📞 Get Access
-
-This documentation is available with a Kingdom Claw license.
-
-**Your license includes:**
-- ✅ Complete source code & documentation
-- ✅ 60+ specialized agent personalities
-- ✅ 1,340+ battle-tested skill library
-- ✅ Self-evolution engine
-- ✅ 21 production design patterns
-- ✅ Social media automation suite
-- ✅ Video generation pipeline
-- ✅ Email outreach engine
-- ✅ Anti-bot web scraping system
-- ✅ Browser automation tools
-- ✅ 1 year of updates & patches
-
----
-
-<div align="center">
-
-<br/><br/>
-
-<pre>
-
-    ███████╗██╗   ██╗██╗██████╗      ██████╗ ███████╗ ██████╗
-    ██╔════╝██║   ██║██║██╔══██╗    ██╔════╝ ██╔════╝██╔═══██╗
-    █████╗  ██║   ██║██║██║  ██║    ██║  ███╗█████╗  ██║   ██║
-    ██╔══╝  ╚██╗ ██╔╝██║██║  ██║    ██║   ██║██╔══╝  ██║   ██║
-    ███████╗ ╚████╔╝ ██║██████╔╝    ╚██████╔╝███████╗╚██████╔╝
-    ╚══════╝  ╚═══╝  ╚═╝╚═════╝      ╚═════╝ ╚══════╝ ╚═════╝
-
-</pre>
-
-**👑 Kingdom Claw**
-
-*The AI Agent System That Builds AI Systems*
-
-*Deploy in Hours. Run Forever. Evolve Always.*
-
-<br/>
-
-</div>
+# Kingdom Claw
+
+Documentation for Kingdom Claw, the autonomous AI agent platform described in this repository.
+
+## Table of Contents
+
+- [What It Is](#what-it-is)
+- [How It Works](#how-it-works)
+- [What's Included](#whats-included)
+- [Getting Started](#getting-started)
+- [Compatibility](#compatibility)
+- [Commercial Services and Pro Version](#commercial-services-and-pro-version)
+- [Six-Skill Orchestration](#six-skill-orchestration)
+- [Safety and Fact Rules](#safety-and-fact-rules)
+- [License](#license)
+
+The complete previous README, including the banner, badges, diagrams, demos, and original marketing copy, is kept at [README-ORIGINAL.md](README-ORIGINAL.md).
+
+## What It Is
+
+Kingdom Claw is documented here as a complete, production-ready AI agent platform. The original README says it is not a chatbot: it is meant to do the work, with 60+ specialized agents, 1,340+ skills, and a self-evolution engine.
+
+This GitHub repository is the public documentation set for that system. It holds architecture notes, operating doctrine, memory and tool notes, integration patterns, licenses, and a sales one-pager. The original README also names runtime folders that are not in this checkout: `architecture/`, `kingdom-claw-core/`, `deployment/`, and `reference/CONFIG-TEMPLATE.yaml`.
+
+Who should use it: operators and agents who need the Kingdom Claw documentation, licenses, and operating rules. The original README also points to a live setup site at [ai.here.now/kingdomclaw](https://ai.here.now/kingdomclaw/).
+
+Original overview copy is preserved in [README-ORIGINAL.md](README-ORIGINAL.md). Identity and doctrine live in [IDENTITY.md](IDENTITY.md), [SOUL.md](SOUL.md), and [CONSTITUTION.md](CONSTITUTION.md).
+
+## How It Works
+
+The original README describes this flow:
+
+1. The operator states a task, such as generating a product-launch video, posting to social channels, or extracting leads from a website.
+2. The documented system routes that request through specialized planners and agents: video planning, script writing, and rendering; social planning, media creation, and posting; or anti-bot browsing, lead enrichment, and email.
+3. The documented result is completed work: a rendered video, posts across named platforms, or extracted and enriched leads.
+
+The original README also describes a self-evolution loop: execute, analyze, detect a pattern, then fix or derive, capture, create or update skills, and reuse those skills.
+
+Every agent starts with [AGENTS.md](AGENTS.md). Harness-specific instructions lead back to that file.
+
+## What's Included
+
+This checkout currently contains these documents and assets:
+
+| Path | Purpose |
+| --- | --- |
+| [README-ORIGINAL.md](README-ORIGINAL.md) | Complete previous README |
+| [ARCHITECTURE.md](ARCHITECTURE.md) | System design notes |
+| [IDENTITY.md](IDENTITY.md) | Kingdom Claw identity |
+| [SOUL.md](SOUL.md) | Operating doctrine |
+| [CONSTITUTION.md](CONSTITUTION.md) | Immutable principles |
+| [BOOT.md](BOOT.md) | Startup checklist |
+| [BOOTSTRAP.md](BOOTSTRAP.md) | Empty bootstrap file already in the repository |
+| [MEMORY.md](MEMORY.md) | Knowledge vault notes |
+| [MEMORY-SYSTEM.md](MEMORY-SYSTEM.md) | Memory layers and domain rules |
+| [HEARTBEAT.md](HEARTBEAT.md) | Idle-period duties |
+| [DATABASE.md](DATABASE.md) | Memory and data architecture |
+| [TOOLS.md](TOOLS.md) | Documented tools |
+| [SELF-EVOLUTION.md](SELF-EVOLUTION.md) | Evolution pipeline and gates |
+| [GIT-WORKFLOW.md](GIT-WORKFLOW.md) | Project lifecycle notes |
+| [ROADMAP.md](ROADMAP.md) | Documented milestones and plans |
+| [SALES-ONE-PAGER.md](SALES-ONE-PAGER.md) | Enterprise sales notes already in the repository |
+| [LICENSE.md](LICENSE.md) | Kingdom Claw license |
+| [LICENSE-ENTERPRISE.md](LICENSE-ENTERPRISE.md) | Enterprise license |
+| [integration/](integration/) | Claude Code, hooks, skill frontmatter, and orchestration notes |
+| [assets/](assets/) | Banner and demo media used by the original README |
+
+The original README lists 11 integrated knowledge systems, 60+ agent personalities, 21 design patterns, and power features for video, social posting, scraping, email, browser control, cron automation, self-evolution, cloud storage, and multi-model routing. Those lists remain in [README-ORIGINAL.md](README-ORIGINAL.md).
+
+### Skills
+
+This repository had no Agent Skills before the standard was applied. The guide below is written from the existing documentation.
+
+| Skill | Purpose |
+| --- | --- |
+| [Repo guide](skills/repo-guide/SKILL.md) | Orients an agent in this documentation repository and points to the matching Kingdom Claw documents |
+
+### Scripts
+
+| Script | Purpose |
+| --- | --- |
+| [Convert](scripts/agent-ready/convert.sh) | Generates harness files and [adapters](adapters/) from one source |
+| [Install](scripts/agent-ready/install.sh) | Auto-detects installed tools and installs skills |
+| [Check](scripts/agent-ready/check_standard.py) | Checks this repository against the agent-ready standard |
+| [integration/enhance-skills.sh](integration/enhance-skills.sh) | Existing script that adds Claude Code pattern frontmatter to OpenClaw skill files under `/data/.openclaw/skills` and `/data/.openclaw/workspace/skills` |
+
+### Plugins
+
+| Harness | File |
+| --- | --- |
+| Claude Code | [.claude-plugin/plugin.json](.claude-plugin/plugin.json) |
+| Codex CLI and Codex app | [plugin.json](plugin.json), [.codex-plugin/plugin.json](.codex-plugin/plugin.json) |
+| Cursor | [.cursor-plugin/plugin.json](.cursor-plugin/plugin.json) |
+| Gemini CLI | [gemini-extension.json](gemini-extension.json) |
+| Antigravity | [.antigravity-plugin/plugin.json](.antigravity-plugin/plugin.json) |
+| Hermes | [adapters/hermes/plugin/plugin.yaml](adapters/hermes/plugin/plugin.yaml) |
+
+## Getting Started
+
+Prerequisites recorded in the original README: Git, and for the documented OpenClaw launch, `npm` plus model API keys. The conversion and installation scripts require Python 3.10 or later. This checkout does not include `reference/CONFIG-TEMPLATE.yaml`.
+
+Clone the repository. This repository is public.
+
+    git clone https://github.com/ClawKingAI/Super-Kingdom-Claw-Docs.git
+    cd Super-Kingdom-Claw-Docs
+
+Opening the cloned repository in an agent needs no extra installation: the active harness files are already included. To use its skills elsewhere, preview and run the installer:
+
+    bash scripts/agent-ready/install.sh --list
+    bash scripts/agent-ready/install.sh --dry-run
+    bash scripts/agent-ready/install.sh
+
+The installer auto-detects tools. Select one tool with --tool followed by its name, or install into another project with --project /path/to/project. It stops instead of overwriting different existing files.
+
+Regenerate all harness files after changing [agent-ready.json](agent-ready.json), [AGENTS.md](AGENTS.md), or a skill:
+
+    bash scripts/agent-ready/convert.sh
+    bash scripts/agent-ready/convert.sh --check
+
+### Claude Code
+
+Open this folder and start Claude Code; it reads [CLAUDE.md](CLAUDE.md). To install the skills for your user:
+
+    bash scripts/agent-ready/install.sh --tool claude-code
+
+To install as a plugin:
+
+    claude plugin marketplace add ClawKingAI/Super-Kingdom-Claw-Docs
+    claude plugin install super-kingdom-claw-docs@super-kingdom-claw-docs-marketplace
+
+### Codex CLI
+
+Open this folder and start Codex; it reads [AGENTS.md](AGENTS.md) and discovers skills in [.agents/skills](.agents/skills/). To install the skills for your user:
+
+    bash scripts/agent-ready/install.sh --tool codex
+
+To register this repository as a plugin marketplace:
+
+    codex plugin marketplace add ClawKingAI/Super-Kingdom-Claw-Docs
+
+### Codex app
+
+Codex app and the ChatGPT desktop app use the same project instructions and skills. Open this repository, or run:
+
+    bash scripts/agent-ready/install.sh --tool codex-app
+
+Alternatively, restart the desktop app after opening a repository that contains [.agents/plugins/marketplace.json](.agents/plugins/marketplace.json), then choose the plugin from the Plugins Directory.
+
+### Cursor
+
+Open this folder in Cursor; it reads [AGENTS.md](AGENTS.md) and [.cursor/rules/agent-ready.mdc](.cursor/rules/agent-ready.mdc). To install the skills for your user:
+
+    bash scripts/agent-ready/install.sh --tool cursor
+
+### Gemini CLI
+
+Open this folder; Gemini CLI reads [GEMINI.md](GEMINI.md). From the repository root, install the extension or the skills:
+
+    gemini extensions install .
+    bash scripts/agent-ready/install.sh --tool gemini-cli
+
+Choose one of these installation methods.
+
+### Antigravity
+
+Open this folder in Antigravity; it reads [AGENTS.md](AGENTS.md) and discovers [.agents/skills](.agents/skills/). To install the whole repository as a plugin, or install only its skills:
+
+    agy plugin install .
+    bash scripts/agent-ready/install.sh --tool antigravity
+
+Choose one of these installation methods.
+
+### Hermes
+
+Launch Hermes inside this repository and trust its project skills when prompted:
+
+    hermes skills trust
+
+To install the skills for your user:
+
+    bash scripts/agent-ready/install.sh --tool hermes
+
+### OpenClaw
+
+Use this repository as an OpenClaw workspace to load its [AGENTS.md](AGENTS.md) and [skills](skills/), or copy the skills into your existing OpenClaw workspace:
+
+    bash scripts/agent-ready/install.sh --tool openclaw
+
+For a custom workspace, add --project /path/to/workspace. The installer does not replace an existing OpenClaw identity or personality. The repository already has its own [IDENTITY.md](IDENTITY.md).
+
+### OpenCode
+
+Open this folder in OpenCode; it reads [AGENTS.md](AGENTS.md) and [opencode.json](opencode.json). To install the skills for your user:
+
+    bash scripts/agent-ready/install.sh --tool opencode
+
+### Any agent
+
+Tell the agent: "Read AGENTS.md at the root of this repository and follow its loading order." An agent that supports Agent Skills but was not detected can use:
+
+    bash scripts/agent-ready/install.sh --tool any
+
+### Other agents
+
+GitHub Copilot, Windsurf, Cline, Continue, Roo Code, Aider and Zed also have instruction files. Install into another project by naming the tool:
+
+    bash scripts/agent-ready/install.sh --tool copilot --project /path/to/project
+
+Aider loads its instructions with aider --read CONVENTIONS.md.
+
+### Use this repository
+
+The original README documents this first-use sequence for the Kingdom Claw framework:
+
+    git clone https://github.com/ClawKingAI/Super-Kingdom-Claw-Docs.git
+    cd Super-Kingdom-Claw-Docs
+    npm install -g openclaw
+    cp reference/CONFIG-TEMPLATE.yaml ~/.openclaw/config.yaml
+    openclaw gateway start
+
+`reference/CONFIG-TEMPLATE.yaml` is not in this checkout. [BLANK: ask David: Where should agents get reference/CONFIG-TEMPLATE.yaml and the runtime folders named in the original README?]
+
+To read the documentation, start with [AGENTS.md](AGENTS.md) and [README-ORIGINAL.md](README-ORIGINAL.md).
+
+## Compatibility
+
+Compatibility below means the repository ships the file format documented by that harness. Runtime testing of Claude Code, Codex CLI, Codex app, Cursor, Gemini CLI, Antigravity, Hermes, OpenClaw, OpenCode, Copilot, Windsurf, Cline, Continue, Roo Code, Aider, and Zed has not been performed in this change.
+
+| Agent harness | Instructions | Skills or packaging |
+| --- | --- | --- |
+| Claude Code | [CLAUDE.md](CLAUDE.md) | [.claude/skills](.claude/skills/), [.claude-plugin/plugin.json](.claude-plugin/plugin.json) |
+| Codex CLI | [AGENTS.md](AGENTS.md) | [.agents/skills](.agents/skills/), [.codex-plugin/plugin.json](.codex-plugin/plugin.json) |
+| Codex app | [AGENTS.md](AGENTS.md) | [.agents/skills](.agents/skills/), [.agents/plugins/marketplace.json](.agents/plugins/marketplace.json) |
+| Cursor | [.cursor/rules/agent-ready.mdc](.cursor/rules/agent-ready.mdc) | [.cursor-plugin/plugin.json](.cursor-plugin/plugin.json) |
+| Gemini CLI | [GEMINI.md](GEMINI.md) | [gemini-extension.json](gemini-extension.json) |
+| Antigravity | [AGENTS.md](AGENTS.md) | [.antigravity-plugin/plugin.json](.antigravity-plugin/plugin.json) |
+| Hermes Agent | [AGENTS.md](AGENTS.md) | [.agents/skills](.agents/skills/), [Hermes plugin](adapters/hermes/plugin/plugin.yaml) |
+| OpenClaw | [AGENTS.md](AGENTS.md) | [skills](skills/) |
+| OpenCode | [AGENTS.md](AGENTS.md) | [opencode.json](opencode.json) |
+| Any agent | [AGENTS.md](AGENTS.md) | [plugin.json](plugin.json) |
+| GitHub Copilot | [.github/copilot-instructions.md](.github/copilot-instructions.md) | [Project installer](scripts/agent-ready/install.sh) |
+| Windsurf | [.windsurf/rules/agent-ready.md](.windsurf/rules/agent-ready.md) | [Project installer](scripts/agent-ready/install.sh) |
+| Cline | [.clinerules/agent-ready.md](.clinerules/agent-ready.md) | [Project installer](scripts/agent-ready/install.sh) |
+| Continue | [.continue/rules/agent-ready.md](.continue/rules/agent-ready.md) | [Project installer](scripts/agent-ready/install.sh) |
+| Roo Code | [.roo/rules/agent-ready.md](.roo/rules/agent-ready.md) | [Project installer](scripts/agent-ready/install.sh) |
+| Aider | [CONVENTIONS.md](CONVENTIONS.md) | [Project installer](scripts/agent-ready/install.sh) |
+| Zed | [AGENTS.md](AGENTS.md) | [Adapter documentation](adapters/README.md) |
+
+## Commercial Services and Pro Version
+
+This repository is not one of the named Pro products with owner-supplied prices. It documents Kingdom Claw licensing, but it does not state a numeric Kingdom Claw price.
+
+- Commercial services: [LICENSE.md](LICENSE.md) grants a perpetual, non-exclusive, worldwide license after purchase to deploy, modify, white-label, resell deployments, and create derivative works. [LICENSE-ENTERPRISE.md](LICENSE-ENTERPRISE.md) describes the enterprise grant. Add-on services named in those files are premium support, custom development, training sessions, and on-site deployment. [SALES-ONE-PAGER.md](SALES-ONE-PAGER.md) says "Contact for pricing."
+- Pro version: [BLANK: ask David: Does Kingdom Claw have a separate Pro version, and what does it include?]
+- Pricing: [BLANK: ask David: What approved numeric price should this README list for Kingdom Claw? The repository says contact for pricing and does not state a number.]
+- Contact: [ai.here.now/kingdomclaw](https://ai.here.now/kingdomclaw/), as recorded in [LICENSE.md](LICENSE.md), [LICENSE-ENTERPRISE.md](LICENSE-ENTERPRISE.md), and the original README.
+
+## Six-Skill Orchestration
+
+This repository can be used within the single-business workflow described in [ORCHESTRATION.md](ORCHESTRATION.md). That workflow keeps one shared business profile and connects Voice ID DNA, Audience ID DNA, Messaging DNA, RightLead, SourceCut and Vision Skillz Studio.
+
+This documentation repository is not one of those six skills. [BLANK: ask David: Which input should Kingdom Claw documentation take from the six-skill workflow, and which output should it provide?]
+
+## Safety and Fact Rules
+
+Use only facts, prices, reviews, and numbers the owner gives you. If something is missing, leave it clearly marked blank and ask the owner for it. Don't make anything up. Never invent customer quotes, testimonials, ratings, user counts, awards, or logos. Fabricated reviews are illegal.
+
+Nothing is sent, posted, published or purchased without the owner's explicit approval. Do not include secrets or personal information. Check finished deliverables on a phone-sized screen.
+
+Existing Kingdom Claw rules that still apply are in [CONSTITUTION.md](CONSTITUTION.md), [AGENTS.md](AGENTS.md), and [MEMORY-SYSTEM.md](MEMORY-SYSTEM.md): no fabrication, approval before irreversible or external actions, and draft-for-review outreach.
+
+## License
+
+Kingdom Claw is covered by the existing [Kingdom Claw License](LICENSE.md) and [Kingdom Claw Enterprise License](LICENSE-ENTERPRISE.md). Those files stay unchanged. This change does not assign a new license.

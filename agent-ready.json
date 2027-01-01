@@ -1,0 +1,12 @@
+{
+  "name": "super-kingdom-claw-docs",
+  "title": "Kingdom Claw",
+  "description": "Documentation for Kingdom Claw, a production-oriented AI agent platform described as 60+ specialized agents, 1,340+ skills, and a self-evolution engine.",
+  "version": "3.0.0",
+  "repository": "https://github.com/ClawKingAI/Super-Kingdom-Claw-Docs",
+  "owner": "ClawKingAI",
+  "discover_skills": true,
+  "skills": [
+    "skills/repo-guide/SKILL.md"
+  ]
+}
