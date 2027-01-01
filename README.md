@@ -1,3 +1,51 @@
+<p align="center">
+  <img src="docs/showcase/banner.png" width="100%" alt="Super-Kingdom-Claw-Docs · Explore the roles and rules behind Kingdom Claw.">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Repository-Public-455564?style=flat-square" alt="Repository · Public">
+  <img src="https://img.shields.io/badge/Files-Markdown-0969da?style=flat-square" alt="Files · Markdown">
+</p>
+
+<p align="center">
+  <a href="https://github.com/ClawKingAI/Super-Kingdom-Claw-Docs">⭐ Star this repo</a>
+  &nbsp; · &nbsp; <a href="https://davidmorgan.pro/">Built by David Morgan</a>
+  &nbsp; · &nbsp; <a href="https://davidmorgan.pro/blog">Blog</a>
+</p>
+
+<p align="center">
+  <img src="assets/videos/kingdom-claw-demo.gif" width="800" alt="Kingdom Claw network demonstration">
+  <br><sub>Kingdom Claw network demonstration</sub>
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=md,bash,git" height="38" alt="Markdown, Bash, Git">
+</p>
+
+## Table of contents
+
+[How it works](#how-it-works) · [Commercial Services](#commercial-services) · [Getting Started](#getting-started) · [Harness compatibility](#harness-compatibility) · [Project guide](#project-guide) · [More from David Morgan](#more-from-david-morgan)
+
+## How it works
+
+The architecture and operating guides describe how agents coordinate work, store information and apply shared rules. The examples show the relationships between agents.
+
+## Commercial Services
+
+[Contact David Morgan](https://davidmorgan.pro/card) about agent design and operating procedures.
+
+## Getting Started
+
+Start with the [architecture](ARCHITECTURE.md) and [operating guide](AGENTS.md). Read both licensing documents before choosing a usage model.
+
+## Harness compatibility
+
+Use this page as a reading guide. Direct integration has not been verified.
+
+For Claude Code, Codex, Cursor, Gemini/Antigravity, Hermes or OpenClaw, start with the relevant instructions below or supply this README as context. Only use tools and files approved for that environment. A guide alone does not establish a tested integration.
+
+## Project guide
+
 <!-- Social Preview Image -->
 <img src="assets/banner.png" alt="Kingdom Claw Banner" width="100%"/>
 
@@ -519,3 +567,26 @@ This documentation is available with a Kingdom Claw license.
 <br/>
 
 </div>
+
+## More from David Morgan
+
+<p align="center">
+  <a href="https://davidmorgan.pro/">Website</a> &nbsp; · &nbsp;
+  <a href="https://davidmorgan.pro/blog">Blog</a> &nbsp; · &nbsp;
+  <a href="https://davidmorgan.pro/card">Digital card</a>
+</p>
+
+<p align="center">
+  <a href="https://x.com/davidmorgan_pro"><img src="https://cdn.simpleicons.org/x/828a95" width="25" height="25" alt="X"></a> &nbsp;
+  <a href="https://www.instagram.com/kingdom_life_site_/"><img src="https://cdn.simpleicons.org/instagram/E4405F" width="25" height="25" alt="Instagram"></a> &nbsp;
+  <a href="https://www.threads.com/@kingdom_life_site_"><img src="https://cdn.simpleicons.org/threads/828a95" width="25" height="25" alt="Threads"></a> &nbsp;
+  <a href="https://www.linkedin.com/in/david-morgan-05a66b206/"><img src="https://skillicons.dev/icons?i=linkedin" width="25" height="25" alt="LinkedIn"></a> &nbsp;
+  <a href="https://www.tiktok.com/@davidmorgan306"><img src="https://cdn.simpleicons.org/tiktok/828a95" width="25" height="25" alt="TikTok"></a> &nbsp;
+  <a href="https://www.youtube.com/@davidmorgan2821"><img src="https://cdn.simpleicons.org/youtube/FF0033" width="25" height="25" alt="YouTube"></a> &nbsp;
+  <a href="https://www.facebook.com/david.mo.554585"><img src="https://cdn.simpleicons.org/facebook/1877F2" width="25" height="25" alt="Facebook"></a> &nbsp;
+  <a href="https://github.com/ClawKingAI"><img src="https://cdn.simpleicons.org/github/828a95" width="25" height="25" alt="GitHub"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ClawKingAI/Super-Kingdom-Claw-Docs">⭐ Star this repo</a>
+</p>
